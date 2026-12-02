@@ -6,10 +6,10 @@ authors:
     given-names: Sathiyamohan
   - family-names: Pathirana
     given-names: Nethmi
-  - family-names: Perera
-    given-names: Asanka
   - family-names: Thuseethan
     given-names: Selvarajah
+  - family-names: Perera
+    given-names: Asanka
   - family-names: Sanjeewani
     given-names: Pubudu
 repository-code: "https://github.com/Nishan-Charlie/VIT_XAI_Bench"

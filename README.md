@@ -2,7 +2,7 @@
 
 ### A Controlled Benchmark of Attribution Methods on Vision Transformers and CNNs
 
-Sathiyamohan Nishankar · Nethmi Pathirana · Asanka Perera · Selvarajah Thuseethan · Pubudu Sanjeewani
+Sathiyamohan Nishankar · Nethmi Pathirana · Selvarajah Thuseethan · Asanka Perera · Pubudu Sanjeewani
 
 [![CI](https://github.com/Nishan-Charlie/VIT_XAI_Bench/actions/workflows/ci.yml/badge.svg)](https://github.com/Nishan-Charlie/VIT_XAI_Bench/actions/workflows/ci.yml)
 [![Pages](https://github.com/Nishan-Charlie/VIT_XAI_Bench/actions/workflows/pages.yml/badge.svg)](https://github.com/Nishan-Charlie/VIT_XAI_Bench/actions/workflows/pages.yml)
@@ -92,8 +92,8 @@ the output format, expected runtimes and known limits.
 @article{nishankar_does_explainability_transfer,
   title   = {Does Explainability Transfer? A Controlled Benchmark of Attribution
              Methods on Vision Transformers and CNNs},
-  author  = {Nishankar, Sathiyamohan and Pathirana, Nethmi and Perera, Asanka
-             and Thuseethan, Selvarajah and Sanjeewani, Pubudu},
+  author  = {Nishankar, Sathiyamohan and Pathirana, Nethmi and Thuseethan, Selvarajah
+             and Perera, Asanka and Sanjeewani, Pubudu},
   year    = {2026}
 }
 ```
