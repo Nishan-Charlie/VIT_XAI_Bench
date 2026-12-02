@@ -6,12 +6,12 @@ authors:
     given-names: Sathiyamohan
   - family-names: Pathirana
     given-names: Nethmi
-  - family-names: Sanjeewani
-    given-names: Pubudu
   - family-names: Perera
     given-names: Asanka
   - family-names: Thuseethan
     given-names: Selvarajah
+  - family-names: Sanjeewani
+    given-names: Pubudu
 repository-code: "https://github.com/Nishan-Charlie/VIT_XAI_Bench"
 license: MIT
 type: software
